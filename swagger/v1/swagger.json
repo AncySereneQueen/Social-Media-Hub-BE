@@ -1,0 +1,18 @@
+{
+  "openapi": "3.0.1",
+  "info": { "title": "Social Media Hub API", "version": "v1" },
+  "paths": {
+    "/api/v1/feed_posts": {
+      "get": {
+        "summary": "List feed posts",
+        "responses": { "200": { "description": "OK" } }
+      }
+    },
+    "/api/v1/social_profiles": {
+      "get": {
+        "summary": "List social profiles",
+        "responses": { "200": { "description": "OK" } }
+      }
+    }
+  }
+}
